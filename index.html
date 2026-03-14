@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online FMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="title">
+            <i class="fa-solid fa-gas-pump"></i>
+            <span><b>FuelNFix</b></span>
+        </div>
+
+        <ol class="lists">
+            <a href="home-page.html"></a><li>Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="sign-up.html">Sign Up</a></li>
+            <li><a href="login-page.html">Log In</a></li>
+        </ol>
+        <button class="bar"><i class="fa-solid fa-bars"></i></button>
+    </header>
+    <div class="dropDown">
+        <ol class="list">
+            <li><a href="home-page.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="sign-up.html">Sign Up</a></li>
+            <li><a href="login-page.html">Log In</a></li>
+            <li><a class="closeBtn">Close</a></li>
+        </ol>
+
+    </div>
+    <h1 style="text-align: center;">Welcome to Online FMS (On Demand Fuel Delivery and Mechanic Service)</h1>
+
+    <p style="color: rgb(255, 77, 0); text-align: center;">
+        Your Reliable Platform for Fuel Delivery and Mechanic Assistance
+    </p>
+
+    <h3 style="text-align: center;">Our Services</h3>
+    <div class="contentBox">
+        <div class="box1">
+            <img src="./assets/petrolb1.png" alt="">
+            <h2>Fuel Delivery</h2>
+
+            <p>
+                Running out of fuel on the road? No worries! Our service delivers fuel directly to your location using
+                GPS tracking, ensuring quick and reliable assistance whenever you need it.
+            </p>
+
+            <a href="login-page.html"> <button>Book Fuel</button></a>
+
+        </div>
+        <div class="box2">
+            <img src="./assets/s1.png" alt="">
+            <h2>Mechanic Service</h2>
+
+            <p>
+                Facing vehicle trouble? Our experienced and well-trained mechanics will reach your location and provide
+                professional repair and maintenance services to get you back on the road safely.
+            </p>
+
+           <a href="login-page.html"><button>Book Mechanic</button></a>
+        </div>
+    </div>
+
+    <script src="https://kit.fontawesome.com/fc01a3af76.js" crossorigin="anonymous"></script>
+    <script>
+        let bar = document.querySelector(".bar");
+        let dropDown = document.querySelector(".dropDown");
+        let closeBtn = document.querySelector(".closeBtn");
+
+        bar.addEventListener("click", function () {
+            dropDown.style.transform = "translateX(0px)";
+        });
+
+        closeBtn.addEventListener("click", function () {
+            dropDown.style.transform = "translateX(-200px)";
+        });
+    </script>
+
+</body>
+
+</html>

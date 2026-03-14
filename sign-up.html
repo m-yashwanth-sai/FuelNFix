@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="sign-up.css">
+</head>
+
+<body>
+    <h1 class="header">Welcome To Registration Process </h1><br>
+    <div class="box">
+        <form id="regForm" onsubmit="register(event)">
+            Name : <input type="text" name="name"><br>
+            Age : <input type="number" name="age"><br>
+            Gender : 
+           <label>
+                <input type="radio" name="gender" value="male">Male
+           </label>
+           <label>
+                <input type="radio" name="gender" value="female">Female
+           </label>
+           <label>
+                <input type="radio" name="gender" value="others">Others
+           </label><br>
+           Email : <input type="email" name="email"><br>
+           Password : <input type="password" name="password"><br>
+           Conform Password : <input type="password" name="conpassword"><br>
+           <button type="submit">register</button>
+        </form>
+        <p>Already Have Account ? </p><a href="login-page.html">login</a>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="script.js"></script>
+</body>
+
+</html>

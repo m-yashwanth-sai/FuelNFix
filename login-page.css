@@ -1,0 +1,195 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(135deg, #fdfbfb, #ebedee);
+
+    font-family: 'Poppins', sans-serif;
+}
+
+.header {
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.box {
+    width: 350px;
+    max-width: 90%;
+
+    padding: 40px;
+
+    background: white;
+    border-radius: 12px;
+
+    box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.15);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: 500;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+
+    border-radius: 6px;
+    border: 1px solid #ccc;
+
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border: 1px solid orange;
+}
+
+/* PASSWORD FIELD FIX */
+
+.passwordBox{
+    position: relative;
+    width: 100%;
+}
+
+.passwordBox input{
+    width: 100%;
+    padding-right: 40px;
+}
+
+.passwordBox i{
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #666;
+}
+
+.passwordBox i:hover{
+    color: orange;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px;
+
+    background: linear-gradient(90deg, #ff8800, #ffb703);
+
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #ffb703, #fb8500);
+}
+
+.divider {
+    margin: 20px 0;
+    font-size: 14px;
+    color: #777;
+}
+
+.socialLogin {
+    display: flex;
+    gap: 20px;
+}
+
+.social {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+    transition: 0.3s;
+}
+
+.social:hover {
+    transform: translateY(-3px);
+}
+
+/* Google */
+.google {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    color: #EA4335;
+}
+
+/* Facebook */
+.facebook {
+    background: #1877F2;
+    color: white;
+}
+
+/* X (Twitter) */
+.x {
+    background: black;
+    color: white;
+}
+
+.register {
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.register a {
+    color: #ff8800;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width:480px) {
+
+    .box {
+        padding: 30px;
+    }
+
+    .socialLogin {
+        gap: 15px;
+    }
+
+    .social {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+
+}

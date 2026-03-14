@@ -1,0 +1,70 @@
+body{
+margin:0;
+min-height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+background: linear-gradient(135deg,#fdfbfb,#ebedee);
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header{
+width:100%;
+text-align:center;
+padding:15px 0;
+color:#5a2d0c;
+background:linear-gradient(90deg,#ffd8a8,#ffb703);
+margin:0;
+box-shadow:0 3px 8px rgba(0,0,0,0.15);
+}
+
+.box{
+width:420px;
+background:white;
+border-radius:10px;
+padding:25px 30px;
+margin-top:40px;
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:12px;
+font-size:16px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"]{
+padding:8px 10px;
+border:1px solid #ccc;
+border-radius:5px;
+font-size:15px;
+}
+
+input:focus{
+outline:none;
+border-color:#ff8800;
+}
+
+label{
+margin-right:10px;
+}
+
+button{
+margin-top:10px;
+padding:10px;
+background:linear-gradient(90deg,#ff8800,#ffb703);
+color:white;
+border:none;
+border-radius:6px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:linear-gradient(90deg,#ffb703,#fb8500);
+}

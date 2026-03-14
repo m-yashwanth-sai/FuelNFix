@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fuel Booking | Online FMS</title>
+
+    <link rel="stylesheet" href="fuel-book.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <h1 class="header">Fuel Booking</h1>
+
+    <div class="box">
+
+        <form onsubmit="bookFuel(event)">
+
+            <!-- Location -->
+            <div class="section">
+
+                <h3>Select Location</h3>
+
+                <label class="option">
+                    <input type="radio" name="location" value="current">
+                    Current Location
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="location" value="manual">
+                    Enter Location
+                    <input type="text" name="manualLocation" placeholder="Enter your location">
+                </label>
+
+            </div>
+
+
+            <!-- Fuel Type -->
+            <div class="section">
+
+                <h3>Fuel Type</h3>
+
+                <label class="option">
+                    <input type="radio" name="fuel" value="petrol"> Petrol
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="fuel" value="diesel"> Diesel
+                </label>
+
+            </div>
+
+
+            <!-- Limit -->
+            <div class="section">
+
+                <h3>Fuel Limit (1-5)</h3>
+
+                <input type="number" name="limit" min="1" max="5" placeholder="Enter limit">
+
+            </div>
+
+            <button type="submit">Book Fuel</button>
+
+        </form>
+
+    </div>
+
+    <!-- SweetAlert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mechanic Booking | Online FMS</title>
+
+    <link rel="stylesheet" href="mechanic-book.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <h1 class="header">Book a Mechanic</h1>
+
+    <div class="box">
+
+        <form onsubmit="bookMechanic(event)">
+            <div class="section">
+
+                <h3>Location</h3>
+
+                <label class="option">
+                    <input type="radio" name="location" value="current">
+                    Use Current Location
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="location" value="manual">
+                    Enter Location Manually
+                </label>
+
+                <input type="text" name="manualLocation" placeholder="Enter your location">
+
+            </div>
+
+
+            <div class="section">
+
+                <h3>Vehicle Type</h3>
+
+                <label class="option">
+                    <input type="radio" name="vehicle" value="car"> Car
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="vehicle" value="bike"> Bike
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="vehicle" value="auto"> Auto
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="vehicle" value="lorry"> Lorry
+                </label>
+
+            </div>
+
+
+            <div class="section">
+
+                <h3>Select Problems</h3>
+
+                <label class="option">
+                    <input type="checkbox" name="problem" value="brake_fail"> Brake Failure
+                </label>
+
+                <label class="option">
+                    <input type="checkbox" name="problem" value="engine_heat"> Engine Overheating
+                </label>
+
+                <label class="option">
+                    <input type="checkbox" name="problem" value="battery_dead"> Battery Dead
+                </label>
+
+                <label class="option">
+                    <input type="checkbox" name="problem" value="puncture"> Tyre Puncture
+                </label>
+
+                <label class="option">
+                    <input type="checkbox" name="problem" value="oil_leak"> Oil Leakage
+                </label>
+
+                <label class="option">
+                    <input type="checkbox" name="problem" value="not_starting"> Vehicle Not Starting
+                </label>
+
+            </div>
+
+
+            <div class="section">
+
+                <h3>Select Mechanic</h3>
+
+                <select name="mechanic">
+
+                    <option value="">Choose Mechanic</option>
+                    <option value="ravi">Ravi Garage</option>
+                    <option value="sai">Sai Auto Works</option>
+                    <option value="city">City Mechanic Hub</option>
+                    <option value="speedfix">SpeedFix Mechanics</option>
+
+                </select>
+
+            </div>
+
+
+            <button type="submit">Book Mechanic</button>
+
+        </form>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

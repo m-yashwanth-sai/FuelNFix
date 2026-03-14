@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Online FMS</title>
+
+    <link rel="stylesheet" href="login-page.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/fc01a3af76.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <h1 class="header">Welcome Back</h1>
+
+    <div class="box">
+
+        <form id="logForm" onsubmit="login(event)">
+
+            <label>Email</label>
+            <input type="email" name="email" placeholder="Enter your email" required>
+
+           <label>Password</label>
+
+<div class="passwordBox">
+    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+    <i class="fa-solid fa-eye" id="togglePassword"></i>
+</div>
+
+            <button type="submit">Login</button>
+
+        </form>
+
+        <div class="divider">OR</div>
+
+        <div class="socialLogin">
+
+            <div class="social google">
+                <i class="fa-brands fa-google"></i>
+            </div>
+
+            <div class="social facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+            </div>
+
+            <div class="social x">
+                <i class="fa-brands fa-x-twitter"></i>
+            </div>
+
+        </div>
+
+        <p class="register">
+            Don't have an account ?
+            <a href="sign-up.html">Register Here</a>
+        </p>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
